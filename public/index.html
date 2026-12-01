@@ -41,8 +41,19 @@
     "@type": "PostalAddress",
     "addressCountry": "JP",
     "addressRegion": "東京都",
-    "addressLocality": "港区",
-    "streetAddress": "南青山2-20-1 平野ビル202"
+    "addressLocality": "目黒区",
+    "streetAddress": "八雲三丁目1-7-212"
+  },
+  "location": {
+    "@type": "Place",
+    "name": "青山リエゾンオフィス",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "JP",
+      "addressRegion": "東京都",
+      "addressLocality": "港区",
+      "streetAddress": "南青山2-20-1 平野ビル202"
+    }
   }
 }
 </script>
@@ -105,33 +116,34 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .menu-btn{display:none;background:none;border:0;padding:10px;cursor:pointer}
 .menu-btn i{display:block;width:34px;height:1px;background:var(--ink);margin:7px 0}
 
-/* ---------- dark hero ---------- */
+/* ---------- light hero ---------- */
 .hero{
-  color:#fff;padding:124px 0 128px;
-  background-color:#0a2338;
+  color:var(--ink);padding:124px 0 128px;
+  background-color:#eef6fb;
   background-image:
-    linear-gradient(100deg,rgba(8,32,54,.95) 0%,rgba(8,32,54,.90) 38%,rgba(8,32,54,.74) 62%,rgba(8,32,54,.24) 100%),
+    linear-gradient(100deg,rgba(255,255,255,.93) 0%,rgba(253,255,255,.88) 42%,rgba(246,252,255,.68) 72%,rgba(238,248,255,.46) 100%),
     url("assets/bg-hero.jpg");
   background-size:cover,cover;
   background-position:center,center 42%;
   background-repeat:no-repeat;
+  border-bottom:1px solid #dde7ee;
 }
-.hero h1{text-shadow:0 2px 20px rgba(0,16,34,.5)}
-.hero p{text-shadow:0 1px 14px rgba(0,16,34,.55)}
-.hero .eyebrow{font-size:12px;letter-spacing:.34em;color:#9aa0a6;margin:0 0 26px}
+.hero h1{text-shadow:0 1px 18px rgba(255,255,255,.95),0 0 44px rgba(255,255,255,.75)}
+.hero p{text-shadow:0 1px 14px rgba(255,255,255,.95)}
+.hero .eyebrow{font-size:12px;letter-spacing:.34em;color:var(--gold-dk);font-weight:700;margin:0 0 26px}
 .hero h1{
-  margin:0;font-family:"Shippori Mincho B1",serif;font-weight:600;
+  margin:0;font-family:"Shippori Mincho B1",serif;font-weight:600;color:var(--navy);
   font-size:clamp(30px,5.4vw,62px);line-height:1.52;letter-spacing:.03em;
 }
-.hero h1 em{font-style:normal;color:var(--gold-lt)}
-.hero p{margin:34px 0 0;font-size:15.5px;color:#cdd1d5;max-width:38em;line-height:2.1}
+.hero h1 em{font-style:normal;color:var(--gold-dk)}
+.hero p{margin:34px 0 0;font-size:15.5px;color:#262c32;max-width:38em;line-height:2.1}
 
 /* ---------- section scaffolding ---------- */
 .sec{padding:112px 0}
 .sec-dark{background:var(--charcoal);color:#fff}
-.label{font-size:12.5px;letter-spacing:.2em;color:#6e7278;margin:0 0 14px}
+.label{font-size:12.5px;letter-spacing:.2em;color:#545a60;font-weight:500;margin:0 0 14px}
 .sec-dark .label{color:#9aa0a6}
-.mark{display:inline-block;background:#fff;padding:7px 22px;margin:0 0 56px;font-size:19px;font-weight:700;letter-spacing:.1em}
+.mark{display:inline-block;background:#fff;padding:7px 22px;margin:0 0 56px;font-size:19px;font-weight:700;letter-spacing:.1em;box-shadow:0 1px 12px rgba(13,44,75,.09)}
 .sec-dark .mark{background:rgba(255,255,255,.14);color:#fff}
 .lead-jp{font-family:"Shippori Mincho B1",serif;color:var(--navy);font-size:clamp(27px,4.4vw,48px);font-weight:600;line-height:1.56;letter-spacing:.02em;margin:0 0 34px}
 .lead-gold{font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:clamp(18px,2.7vw,28px);font-weight:600;letter-spacing:.06em;margin:0 0 40px;line-height:1.7}
@@ -216,23 +228,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .feat-h{display:flex;align-items:baseline;gap:24px;margin:0 0 22px}
 .feat-h .no{font-size:15px;letter-spacing:.1em;color:var(--gold-dk);flex-shrink:0;font-weight:700}
 .feat-h h3{font-family:"Shippori Mincho B1",serif;font-size:clamp(22px,3.4vw,36px);font-weight:600;margin:0;letter-spacing:.04em;line-height:1.5}
-.feat p{margin:0 0 0 clamp(0px,4vw,63px);font-size:15px;color:#2a2e33;line-height:2.15;max-width:44em}
+.feat p{margin:0 0 0 clamp(0px,4vw,63px);font-size:15px;color:#232930;line-height:2.15;max-width:44em}
 #feature{
-  background-color:#f2f1ee;
+  background-color:#f5fafd;
   background-image:
-    linear-gradient(95deg,rgba(246,245,242,.95) 0%,rgba(246,245,242,.93) 52%,rgba(246,245,242,.66) 100%),
+    linear-gradient(95deg,rgba(255,255,255,.93) 0%,rgba(253,255,255,.89) 52%,rgba(244,251,255,.60) 100%),
     url("assets/bg-feature.jpg");
   background-size:cover,cover;
   background-position:center,center 34%;
   background-repeat:no-repeat;
 }
-#feature .feat-h h3{color:var(--navy)}
+#feature .feat-h h3{color:var(--navy);text-shadow:0 1px 16px rgba(255,255,255,.9)}
+#feature .feat p{text-shadow:0 1px 12px rgba(255,255,255,.88)}
 
 /* ---------- company table ---------- */
 .tbl{width:100%;border-collapse:collapse;border-top:1px solid var(--line)}
 .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:24px 10px;text-align:left;vertical-align:top;font-size:15px;line-height:2}
 .tbl th{width:210px;font-weight:700;letter-spacing:.06em}
-.tbl td{color:#2a2e33}
+.tbl td{color:#232930}
 .tbl ol{margin:0;padding-left:1.4em}
 .tbl li{margin-bottom:5px}
 .tbl li:last-child{margin-bottom:0}
@@ -241,25 +254,26 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 
 /* ---------- contact ---------- */
 .contact{
-  color:#fff;padding:104px 0;
-  background-color:var(--navy);
+  color:var(--ink);padding:104px 0;
+  background-color:#edf5fa;
   background-image:
-    linear-gradient(100deg,rgba(9,35,60,.96) 0%,rgba(9,35,60,.92) 48%,rgba(9,35,60,.76) 100%),
+    linear-gradient(100deg,rgba(255,255,255,.94) 0%,rgba(252,255,255,.89) 48%,rgba(243,251,255,.64) 100%),
     url("assets/bg-contact.jpg");
   background-size:cover,cover;
   background-position:center,center 38%;
   background-repeat:no-repeat;
+  border-top:1px solid #dde7ee;
 }
-.contact .label{color:#a8bace}
-.contact .mark{background:rgba(255,255,255,.14);color:#fff}
-.contact h2{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,3.4vw,38px);font-weight:600;margin:0 0 22px;line-height:1.6;letter-spacing:.03em}
-.contact > .wrap > p{margin:0 0 44px;font-size:15.5px;color:#c6d4e1;max-width:42em;line-height:2.1}
-.cbox{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.22);margin:0}
-.cbox div{background:rgba(7,30,52,.82);padding:34px 32px}
-.cbox dt{font-size:11.5px;letter-spacing:.22em;color:#a8bace;margin-bottom:12px}
-.cbox dd{margin:0;font-size:clamp(17px,2.2vw,22px);font-weight:700;letter-spacing:.03em;word-break:break-all}
+.contact .label{color:var(--gold-dk);font-weight:700}
+.contact .mark{background:var(--navy);color:#fff}
+.contact h2{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,3.4vw,38px);font-weight:600;margin:0 0 22px;line-height:1.6;letter-spacing:.03em;color:var(--navy);text-shadow:0 1px 16px rgba(255,255,255,.9)}
+.contact > .wrap > p{margin:0 0 44px;font-size:15.5px;color:#262c32;max-width:42em;line-height:2.1;text-shadow:0 1px 12px rgba(255,255,255,.9)}
+.cbox{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(13,44,75,.2);border:1px solid rgba(13,44,75,.2);margin:0}
+.cbox div{background:rgba(255,255,255,.93);padding:34px 32px}
+.cbox dt{font-size:11.5px;letter-spacing:.22em;color:var(--gold-dk);font-weight:700;margin-bottom:12px}
+.cbox dd{margin:0;font-size:clamp(17px,2.2vw,22px);font-weight:700;letter-spacing:.03em;word-break:break-all;color:var(--navy)}
 .cbox dd a:hover{text-decoration:underline}
-.cnote{margin:26px 0 0;font-size:13.5px;color:#a8bace;line-height:1.95}
+.cnote{margin:26px 0 0;font-size:13.5px;color:#3c4248;line-height:1.95;text-shadow:0 1px 12px rgba(255,255,255,.9)}
 
 /* ---------- footer ---------- */
 .ft{background:var(--charcoal);color:#e6e6e6;padding:88px 0 40px}
@@ -311,9 +325,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .tbl td{padding:0 0 20px;border-bottom:1px solid var(--line)}
   .sign{text-align:left}
   .ft-top{grid-template-columns:1fr}
-  .hero{background-image:linear-gradient(170deg,rgba(8,32,54,.90) 0%,rgba(8,32,54,.95) 70%),url("assets/bg-hero.jpg")}
-  #feature{background-image:linear-gradient(180deg,rgba(246,245,242,.94),rgba(246,245,242,.95)),url("assets/bg-feature.jpg")}
-  .contact{background-image:linear-gradient(170deg,rgba(9,35,60,.93) 0%,rgba(9,35,60,.96) 100%),url("assets/bg-contact.jpg")}
+  .hero{background-image:linear-gradient(170deg,rgba(255,255,255,.86) 0%,rgba(250,254,255,.93) 70%),url("assets/bg-hero.jpg")}
+  #feature{background-image:linear-gradient(180deg,rgba(255,255,255,.90),rgba(250,254,255,.93)),url("assets/bg-feature.jpg")}
+  .contact{background-image:linear-gradient(170deg,rgba(255,255,255,.88) 0%,rgba(250,254,255,.94) 100%),url("assets/bg-contact.jpg")}
 }
 </style>
 </head>
@@ -540,9 +554,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
       <table class="tbl">
         <tbody>
           <tr><th scope="row">商号</th><td>有限会社くりぼう</td></tr>
-          <tr><th scope="row">青山オフィス</th><td>東京都港区南青山2-20-1　平野ビル202</td></tr>
+          <tr><th scope="row">所在地</th><td>東京都目黒区八雲三丁目1-7-212</td></tr>
+          <tr><th scope="row">青山リエゾンオフィス</th><td>東京都港区南青山2-20-1　平野ビル202</td></tr>
           <tr><th scope="row">代表者</th><td>取締役社長　杉浦 公庸</td></tr>
           <tr><th scope="row">設立</th><td>平成14年6月14日</td></tr>
+          <tr><th scope="row">資本金</th><td>300万円</td></tr>
           <tr><th scope="row">事業内容</th><td>
             <ol>
               <li>教育コンサルティング（不登校支援）</li>
@@ -588,7 +604,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
       <div class="ft-logo">
         <b>有限会社くりぼう</b>
         <span>KURIBOU INC.</span>
-        <p>青山オフィス<br>東京都港区南青山2-20-1　平野ビル202<br>
+        <p>東京都目黒区八雲三丁目1-7-212<br>
+        青山リエゾンオフィス<br>東京都港区南青山2-20-1　平野ビル202<br>
         TEL <a href="tel:0334795018">03-3479-5018</a></p>
       </div>
       <div>
